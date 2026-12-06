@@ -76,6 +76,25 @@ in the local outbox. The email is not sent to a real supplier. If approval was
 already recorded, the CLI may return `"changed": false`; this means the repeat
 click did not change the existing decision.
 
+To approve the delivery email, run:
+```powershell
+$jobId = "job-379e56c02dfc4b90a03eddb872cdab47"
+$pending = python -m amber.interface.cli list_approvals $jobId | ConvertFrom-Json
+$pending.approvals | Format-List id,status,idem_key
+
+$approvalId = $pending.approvals[0].id
+$approverName = Read-Host "Approver name"
+python -m amber.interface.cli approve $approvalId --approver $approverName --reason "Reviewed the cited delivery facts"
+python -m amber.interface.cli get_status $jobId
+```
+For a fresh simulator run starting at 2026-12-05, use a new database filename:
+
+```powershell
+$env:AMBER_DB_PATH = ".\data\simulation-clean.sqlite3"
+python -m amber.sim.run
+Remove-Item Env:AMBER_DB_PATH
+```
+
 The general submittal planner is currently a fixed stub. Starting a submittal
 request does not yet demonstrate a complete late-submittal chase.
 

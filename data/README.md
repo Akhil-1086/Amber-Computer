@@ -5,8 +5,7 @@ Computer hackathon demo. No real companies, people, contact details, projects,
 or correspondence are represented. Vendor and sender addresses use reserved
 `example.com`, `example.net`, or `example.org` domains.
 
-The files were generated deterministically by `scripts/generate_synthetic_data.py`.
-The dates are anchored to a fictional project snapshot on 2026-12-05. Exactly
+The files were generated deterministically by `scripts/generate_synthetic_data.py`. Exactly
 eight vendor-held submittals have due dates more than seven calendar days before
 that snapshot. Schedule dates, lead times, review periods, purchase orders, and
 delivery quantities are invented test values. Mailbox JSON messages are short

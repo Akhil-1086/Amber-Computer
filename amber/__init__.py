@@ -1,0 +1,2 @@
+"""Amber Computer application package."""
+

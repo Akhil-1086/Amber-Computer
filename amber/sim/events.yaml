@@ -1,0 +1,31 @@
+days:
+  - day: 1
+    events:
+      - type: email
+        message_id: MAIL-001
+  - day: 2
+    events:
+      - type: email
+        message_id: MAIL-002
+  - day: 3
+    events:
+      - type: schedule_change
+        activity_id: ACT-101
+        required_on_site_date: "2027-02-01"
+  - day: 4
+    events:
+      - type: tool_failure
+        tool: mail.send
+        times: 2
+  - day: 5
+    events:
+      - type: email
+        message_id: MAIL-005
+  - day: 6
+    events:
+      - type: email
+        message_id: MAIL-006
+  - day: 7
+    events:
+      - type: email
+        message_id: MAIL-007

@@ -33,39 +33,51 @@ Run the seven-day synthetic event simulation:
 python -m amber.sim.run
 ```
 
-It advances the persisted simulated clock, applies the events in
-`amber/sim/events.yaml`, and prints a JSON summary. To start a job from the
-command line, run:
+The simulator applies the events in `amber/sim/events.yaml` and prints a JSON
+summary. It uses a persisted simulated date in `data/simulation.sqlite3`, so a
+later run continues from the last saved date. A standalone simulation can show
+`"actions": []`; it applies events but does not start a follow-up job. For a
+fresh baseline date, set `AMBER_DB_PATH` to a new SQLite filename before
+running it.
 
-```sh
-python -m amber.interface.cli start_job "Review overdue vendor submittals"
+PowerShell example:
+
+```powershell
+$env:AMBER_DB_PATH = ".\data\simulation-fresh.sqlite3"
+python -m amber.sim.run
+Remove-Item Env:AMBER_DB_PATH
 ```
 
-The output includes a `job_id`. Use it with `get_status`, `get_report`, or
-`get_log`, for example:
+To run the delivery follow-up workflow, use PowerShell from the repository
+root. These commands keep the returned IDs in variables, so you do not need to
+type placeholders such as `JOB_ID` or `APPROVAL_ID`:
 
-```sh
-python -m amber.interface.cli get_status JOB_ID
-python -m amber.interface.cli get_report JOB_ID
+```powershell
+$job = python -m amber.interface.cli start_job "Follow up on short or late deliveries" | ConvertFrom-Json
+$job | Format-List job_id,status
+
+$pending = python -m amber.interface.cli list_approvals $job.job_id | ConvertFrom-Json
+$pending.approvals | Format-List id,status,idem_key,reason
 ```
 
-To run the delivery follow-up job, start it with:
+The delivery job should be `waiting` with a pending approval. No message is
+written while it waits. Approve the exact pending action:
 
-```sh
-python -m amber.interface.cli start_job "Follow up on short or late deliveries"
+```powershell
+$approvalId = $pending.approvals[0].id
+$approverName = Read-Host "Approver name"
+python -m amber.interface.cli approve $approvalId --approver $approverName --reason "Reviewed the cited delivery facts"
+python -m amber.interface.cli get_status $job.job_id
+Get-ChildItem .\data\outbox\*.eml
 ```
 
-The job reads purchase orders and deliveries, verifies each proposed email
-against the synthetic source rows, and pauses at `awaiting_approval`. Inspect
-the approval, then approve it with the returned approval ID and job ID:
+After approval, the job should be `done`, and one mock email should be present
+in the local outbox. The email is not sent to a real supplier. If approval was
+already recorded, the CLI may return `"changed": false`; this means the repeat
+click did not change the existing decision.
 
-```sh
-python -m amber.interface.cli list_approvals JOB_ID
-python -m amber.interface.cli approve APPROVAL_ID --approver "Your Name" --reason "Reviewed the cited delivery facts"
-```
-
-The executor sends the exact approved payload to the local outbox. A changed
-payload requires a new approval.
+The general submittal planner is currently a fixed stub. Starting a submittal
+request does not yet demonstrate a complete late-submittal chase.
 
 The CLI also supports `list_approvals`, `approve`, `reject`, `advance_day`, and
 `cancel_job`. Approval commands require an approver name.

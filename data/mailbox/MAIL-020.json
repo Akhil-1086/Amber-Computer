@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-020",
+  "thread": "THREAD-SUB-020",
+  "sender": "tavi@junipergrid.example.com",
+  "date": "2026-12-24T09:00:00+05:30",
+  "subject": "SUB-020 promise update",
+  "body": "We expect SUB-020 to be ready by 2026-12-22.",
+  "attachments": [],
+  "scenario": "promise"
+}

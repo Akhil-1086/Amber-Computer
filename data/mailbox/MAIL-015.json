@@ -1,0 +1,12 @@
+{
+  "id": "MAIL-015",
+  "thread": "THREAD-SUB-015",
+  "sender": "ari@blueheron.example.com",
+  "date": "2026-12-19T09:00:00+05:30",
+  "subject": "SUB-015 attachment update",
+  "body": "Please see the attached compliance sheet for SUB-015.",
+  "attachments": [
+    "SUB-015_compliance.pdf"
+  ],
+  "scenario": "attachment"
+}

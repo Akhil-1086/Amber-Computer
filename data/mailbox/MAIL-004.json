@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-004",
+  "thread": "THREAD-SUB-004",
+  "sender": "mystery@unlisted.example.net",
+  "date": "2026-12-08T09:00:00+05:30",
+  "subject": "SUB-004 unknown sender update",
+  "body": "I can send the drawing set tomorrow. Please update SUB-004.",
+  "attachments": [],
+  "scenario": "unknown_sender"
+}

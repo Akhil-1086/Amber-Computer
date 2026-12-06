@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-010",
+  "thread": "THREAD-SUB-010",
+  "sender": "sana@mosaicpeak.example.com",
+  "date": "2026-12-14T09:00:00+05:30",
+  "subject": "SUB-010 promise update",
+  "body": "We plan to return SUB-010 with corrections on 2026-12-15.",
+  "attachments": [],
+  "scenario": "promise"
+}

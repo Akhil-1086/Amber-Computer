@@ -1,0 +1,7 @@
+delivery_id,po_id,expected_date,delivered_date,quantity_ordered,quantity_received,status
+DEL-001,PO-001,2027-02-20,,12,0,not_shipped
+DEL-002,PO-002,2027-02-10,,4,0,not_shipped
+DEL-003,PO-003,2026-11-30,2026-12-02,6,4,short_delivery
+DEL-004,PO-004,2027-03-01,,80,0,not_shipped
+DEL-005,PO-005,2026-12-01,2026-12-01,20,20,complete
+DEL-006,PO-003,2026-12-08,,2,0,awaiting_balance

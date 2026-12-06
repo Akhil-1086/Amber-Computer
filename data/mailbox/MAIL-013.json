@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-013",
+  "thread": "THREAD-SUB-013",
+  "sender": "mira@copperfinch.example.com",
+  "date": "2026-12-17T09:00:00+05:30",
+  "subject": "SUB-013 unrelated update",
+  "body": "Thanks for the coordination call. We will review the open list.",
+  "attachments": [],
+  "scenario": "unrelated"
+}

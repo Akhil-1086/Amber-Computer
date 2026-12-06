@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-007",
+  "thread": "THREAD-SUB-007",
+  "sender": "mira@copperfinch.example.com",
+  "date": "2026-12-11T09:00:00+05:30",
+  "subject": "SUB-007 submitted update",
+  "body": "The SUB-007 package was uploaded today as revision 2.",
+  "attachments": [],
+  "scenario": "submitted"
+}

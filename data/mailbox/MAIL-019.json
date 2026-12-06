@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-019",
+  "thread": "THREAD-SUB-019",
+  "sender": "mira@copperfinch.example.com",
+  "date": "2026-12-23T09:00:00+05:30",
+  "subject": "SUB-019 question update",
+  "body": "Who should receive the SUB-019 sample board?",
+  "attachments": [],
+  "scenario": "question"
+}

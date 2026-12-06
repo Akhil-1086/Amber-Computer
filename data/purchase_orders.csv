@@ -1,0 +1,6 @@
+po_id,vendor_id,package,status,order_date,required_on_site_date,amount_usd
+PO-001,VEN-001,Switchgear package,open,2026-10-20,2027-03-15,48200.00
+PO-002,VEN-002,Air handling units,open,2026-11-02,2027-02-28,36750.00
+PO-003,VEN-003,Pump package,partially_received,2026-10-14,2027-01-30,12900.00
+PO-004,VEN-004,Cable tray package,open,2026-11-18,2027-03-22,8450.00
+PO-005,VEN-005,Valve package,closed,2026-09-25,2026-12-20,5200.00

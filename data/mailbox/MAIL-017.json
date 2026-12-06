@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-017",
+  "thread": "THREAD-SUB-017",
+  "sender": "ivo@cedarorbit.example.com",
+  "date": "2026-12-21T09:00:00+05:30",
+  "subject": "SUB-017 submitted update",
+  "body": "Revision 3 for SUB-017 is ready for your review.",
+  "attachments": [],
+  "scenario": "submitted"
+}

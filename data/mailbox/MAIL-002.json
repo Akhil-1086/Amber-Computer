@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-002",
+  "thread": "THREAD-SUB-002",
+  "sender": "tavi@junipergrid.example.com",
+  "date": "2026-12-06T09:00:00+05:30",
+  "subject": "SUB-002 out of office update",
+  "body": "I am out of office until 2026-12-09. Please contact our team inbox for urgent matters.",
+  "attachments": [],
+  "scenario": "out_of_office"
+}

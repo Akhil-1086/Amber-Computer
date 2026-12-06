@@ -1,0 +1,16 @@
+{
+  "seed_count": 200,
+  "snapshot_date": "2026-12-05",
+  "late_threshold_days": 7,
+  "late_submittals_per_run": 8,
+  "outbox_entries_per_idempotency_key": 1,
+  "unapproved_sends_per_run": 0,
+  "unsourced_claims_accepted_per_run": 0,
+  "recovery_status": "succeeded",
+  "crash_points": [
+    "before_send",
+    "after_send"
+  ],
+  "model_calls_per_run": 0,
+  "cost_usd_per_run": 0.0
+}

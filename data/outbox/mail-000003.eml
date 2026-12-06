@@ -1,0 +1,18 @@
+To: ari@blueheron.example.com
+From: amber-mock@example.invalid
+Subject: Delivery follow-up: DEL-003
+Message-ID: <mock-000003@amber.invalid>
+X-Amber-Idempotency-Key: =?utf-8?q?job-10a3677610f44f86bc0d8785ed9d3fd6=3Ama?=
+ =?utf-8?q?il=2Esend=3ADEL-003=3Aari=40blueheron=2Eexample=2Ecom=3Adelivery?=
+ =?utf-8?q?=5Ffollow=5Fup=3A1?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Our record shows 4 of 6 units received for DEL-003 against PO-003. (Source: d=
+eliveries.csv:4)
+
+The expected date was 2026-11-30 and the recorded delivery date was 2026-12-0=
+2. (Source: deliveries.csv:4)
+
+Could you please confirm the status of the outstanding quantity?

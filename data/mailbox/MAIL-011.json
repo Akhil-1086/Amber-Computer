@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-011",
+  "thread": "THREAD-SUB-011",
+  "sender": "ivo@cedarorbit.example.com",
+  "date": "2026-12-15T09:00:00+05:30",
+  "subject": "SUB-011 out of office update",
+  "body": "I will be away through 2026-12-12; responses may be delayed.",
+  "attachments": [],
+  "scenario": "out_of_office"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-016",
+  "thread": "THREAD-SUB-016",
+  "sender": "sana@mosaicpeak.example.com",
+  "date": "2026-12-20T09:00:00+05:30",
+  "subject": "SUB-016 delay update",
+  "body": "SUB-016 needs one more internal check; we cannot confirm a date yet.",
+  "attachments": [],
+  "scenario": "delay"
+}

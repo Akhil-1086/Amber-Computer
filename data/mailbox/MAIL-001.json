@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-001",
+  "thread": "THREAD-SUB-001",
+  "sender": "mira@copperfinch.example.com",
+  "date": "2026-12-05T09:00:00+05:30",
+  "subject": "SUB-001 promise update",
+  "body": "We expect to send SUB-001 on 2026-12-11.",
+  "attachments": [],
+  "scenario": "promise"
+}

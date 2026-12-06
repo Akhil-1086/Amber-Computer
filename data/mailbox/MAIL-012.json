@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-012",
+  "thread": "THREAD-SUB-012",
+  "sender": "noa@silverkite.example.com",
+  "date": "2026-12-16T09:00:00+05:30",
+  "subject": "SUB-012 dispute update",
+  "body": "Our records show SUB-012 was sent on 2026-11-26. Please check your log.",
+  "attachments": [],
+  "scenario": "dispute"
+}

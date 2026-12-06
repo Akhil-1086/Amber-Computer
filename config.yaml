@@ -1,0 +1,8 @@
+# Shared operating thresholds for the job engine.
+late_threshold_days: 7
+at_risk_threshold_days: 14
+max_retries: 3
+step_limit: 50
+confidence_threshold_high: 0.8
+confidence_threshold_low: 0.5
+model_name: claude-sonnet-5-5

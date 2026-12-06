@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-006",
+  "thread": "THREAD-SUB-006",
+  "sender": "noa@silverkite.example.com",
+  "date": "2026-12-10T09:00:00+05:30",
+  "subject": "SUB-006 delay update",
+  "body": "SUB-006 is delayed while our shop checks the dimensions. We will send an update next week.",
+  "attachments": [],
+  "scenario": "delay"
+}

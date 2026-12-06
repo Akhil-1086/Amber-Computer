@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-009",
+  "thread": "THREAD-SUB-009",
+  "sender": "ari@blueheron.example.com",
+  "date": "2026-12-13T09:00:00+05:30",
+  "subject": "SUB-009 reviewer note update",
+  "body": "We forwarded SUB-009 to the design reviewer on 2026-12-02.",
+  "attachments": [],
+  "scenario": "reviewer_note"
+}

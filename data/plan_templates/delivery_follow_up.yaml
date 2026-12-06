@@ -1,0 +1,30 @@
+goal: Find short or late deliveries against purchase orders and gather sourced facts for a supplier follow-up.
+success_criteria:
+  - Identify deliveries whose received quantity is less than the ordered quantity.
+  - Identify incomplete deliveries whose expected date has passed on the simulated clock.
+  - Cite the purchase order, delivery, and vendor source rows for each supplier follow-up.
+  - Route any supplier email through mail.send and require approval of the exact payload.
+assumptions: []
+questions: []
+missing_tools: []
+steps:
+  - id: purchase_orders
+    kind: po.query
+    tool_or_specialist: po.query
+    depends_on: []
+    for_each: null
+    done_when: Return purchase orders with source references.
+  - id: deliveries
+    kind: delivery.query
+    tool_or_specialist: delivery.query
+    depends_on:
+      - purchase_orders
+    for_each: null
+    done_when: Compare delivered quantities and dates against the linked purchase orders.
+  - id: supplier_follow_up
+    kind: mail.send
+    tool_or_specialist: mail.send
+    depends_on:
+      - deliveries
+    for_each: follow_up_deliveries
+    done_when: Send a verified supplier email only after approval of its exact payload.

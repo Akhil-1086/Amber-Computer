@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-005",
+  "thread": "THREAD-SUB-005",
+  "sender": "ivo@cedarorbit.example.com",
+  "date": "2026-12-09T09:00:00+05:30",
+  "subject": "SUB-005 missing attachment update",
+  "body": "Attached is the revised SUB-005 datasheet for review. The file name mentioned here is SUB-005_datasheet.pdf.",
+  "attachments": [],
+  "scenario": "missing_attachment"
+}

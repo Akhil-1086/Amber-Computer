@@ -1,0 +1,10 @@
+{
+  "id": "MAIL-003",
+  "thread": "THREAD-SUB-003",
+  "sender": "mailer-daemon@example.com",
+  "date": "2026-12-07T09:00:00+05:30",
+  "subject": "SUB-003 bounce update",
+  "body": "Delivery Status Notification: message to ari@blueheron.example.com could not be delivered.",
+  "attachments": [],
+  "scenario": "bounce"
+}
